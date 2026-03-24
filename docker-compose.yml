@@ -1,0 +1,10 @@
+services:
+  rag-service:
+    build: .
+    container_name: rag-service
+    ports:
+      - "8002:8002"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - ./chroma_db:/app/chroma_db

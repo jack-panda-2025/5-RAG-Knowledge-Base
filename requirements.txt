@@ -1,0 +1,9 @@
+anthropic
+chromadb
+langchain-text-splitters
+fastapi
+uvicorn[standard]
+pydantic
+pypdf
+python-dotenv
+python-multipart
